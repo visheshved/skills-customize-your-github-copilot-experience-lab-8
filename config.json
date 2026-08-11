@@ -65,6 +65,20 @@
       "description": "Learn how to build a REST API with FastAPI, handle requests, validate input, and return JSON responses.",
       "path": "assignments/fastapi-rest-apis",
       "dueDate": "2026-08-18"
+    },
+    {
+      "id": "fastapi-db-rest-apis",
+      "title": "Database-Backed REST APIs with FastAPI",
+      "description": "Build a FastAPI application that stores data in SQLite and exposes CRUD endpoints with request validation.",
+      "path": "assignments/fastapi-db-rest-apis",
+      "dueDate": "2026-08-18",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
